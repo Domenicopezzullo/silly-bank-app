@@ -1,0 +1,20 @@
+[
+  {
+    "timestamp": "2026-02-21T23:04:54.195Z",
+    "score": 91,
+    "label": "Excellent",
+    "errors": 0,
+    "warnings": 7,
+    "filesScanned": 13,
+    "filesAffected": 5
+  },
+  {
+    "timestamp": "2026-02-21T23:07:54.688Z",
+    "score": 96,
+    "label": "Excellent",
+    "errors": 0,
+    "warnings": 3,
+    "filesScanned": 13,
+    "filesAffected": 3
+  }
+]
